@@ -10,7 +10,7 @@ except Exception:
     psycopg2 = None
     RealDictCursor = None
 
-TOKEN = "8925665338:AAHxDo5LDwUH221lQTAxa3hu3AB23oG9mfQ"
+TOKEN = "8740453719:AAGKGuZA_XqxiqK2Dc9apmRdOpQggfajLSw"
 BOT_VERSION = "V4"
 ADMIN_MAIN = "raouf100k"
 APPROVERS = {"raouf100k", "shad6w66"}

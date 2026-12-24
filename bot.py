@@ -10,7 +10,7 @@ except Exception:
     psycopg2 = None
     RealDictCursor = None
 
-TOKEN = os.environ.get("BOT_TOKEN", "PUT_NEW_TOKEN_HERE").strip()
+TOKEN = os.environ.get("BOT_TOKEN", "8740453719:AAF-DPI3BGpwXorhTqaWPjRusVK6sOOanN8").strip()
 BOT_VERSION = "V7"
 ADMIN_MAIN = "raouf100k"
 APPROVERS = {"raouf100k", "shad6w66"}

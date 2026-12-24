@@ -10,8 +10,8 @@ except Exception:
     psycopg2 = None
     RealDictCursor = None
 
-TOKEN = "8925665338:AAEc8VNkL4etJ2plfQIMRnYzncddzzeNTU8"
-BOT_VERSION = "V4.5"
+TOKEN = "8740453719:AAFiEeIxLm_ilAchH6heIlPH3sKdX70Cj9Y"
+BOT_VERSION = "V7"
 ADMIN_MAIN = "raouf100k"
 APPROVERS = {"raouf100k", "shad6w66"}
 LOG_CHANNEL = "@daliltika"

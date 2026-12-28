@@ -10,8 +10,8 @@ except Exception:
     psycopg2 = None
     RealDictCursor = None
 
-TOKEN = os.environ.get("BOT_TOKEN", "8925665338:AAEc8VNkL4etJ2plfQIMRnYzncddzzeNTU8").strip()
-BOT_VERSION = "V4"
+TOKEN = os.environ.get("BOT_TOKEN", "8740453719:AAErGCkF-sln4avkyc28tOHsroibopvcZSM").strip()
+BOT_VERSION = "V8"
 ADMIN_MAIN = "raouf100k"
 APPROVERS = {"raouf100k", "shad6w66"}
 LOG_CHANNEL = "@daliltika"
